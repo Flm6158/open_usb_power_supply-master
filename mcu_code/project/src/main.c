@@ -55,6 +55,7 @@ int main(void) {
 
     /* init usart2 function. */
     wk_usart2_init();
+    wk_usart2_init();
 
     /* init spi1 function. */
     wk_spi1_init(SPI_FRAME_8BIT);
