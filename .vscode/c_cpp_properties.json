@@ -1,0 +1,40 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${default}",
+                "${workspaceFolder}/mcu_code/usb-power-supply/include",
+                "${workspaceFolder}/mcu_code/usb-power-supply/user/mcu_os/mcu",
+                "${workspaceFolder}/mcu_code/usb-power-supply/user/mcu_os/mo_core",
+                "${workspaceFolder}/mcu_code/usb-power-supply/include/libraries/cmsis/cm4/device_support",
+                "${workspaceFolder}/mcu_code/usb-power-supply/include/libraries/cmsis/cm4/core_support",
+                "${workspaceFolder}/mcu_code/usb-power-supply/include/libraries/drivers/inc",
+                "${workspaceFolder}/mcu_code/usb-power-supply/user/btn",
+                "${workspaceFolder}/mcu_code/usb-power-supply/user/mcu_os/mo_input",
+                "${workspaceFolder}/mcu_code/usb-power-supply/user/usr_apps",
+                "${workspaceFolder}/mcu_code/usb-power-supply/user/drivers",
+                "${workspaceFolder}/mcu_code/project/AT32_IDE/user/usr_apps",
+                "${workspaceFolder}/mcu_code/project/inc",
+                "${workspaceFolder}/mcu_code/project/AT32_IDE/user/mcu_os/mcu",
+                "${workspaceFolder}/mcu_code/project/AT32_IDE/user/mcu_os/mo_core",
+                "${workspaceFolder}/mcu_code/project/AT32_IDE/bsp",
+                "${workspaceFolder}/mcu_code/project/AT32_IDE/user/btn",
+                "${workspaceFolder}/mcu_code/libraries/drivers/inc",
+                "${workspaceFolder}/mcu_code/libraries/cmsis/cm4/device_support",
+                "${workspaceFolder}/mcu_code/libraries/cmsis/cm4/core_support",
+                "${workspaceFolder}/mcu_code/project/AT32_IDE/user/mcu_os/mo_input",
+                "${workspaceFolder}/mcu_code/middlewares/i2c_application_library",
+                "${workspaceFolder}/mcu_code/project/AT32_IDE/bsp/lcd"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "gnu++14"
+        }
+    ],
+    "version": 4
+}
